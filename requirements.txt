@@ -1,0 +1,11 @@
+pandas
+pyarrow
+openpyxl
+kaggle
+ucimlrepo
+six
+
+#duckdb ets un moteur SQL analytique embarqué. Il peut analyser directement les CSV et Parquet sans charger toutes les données dans un DataFrame Pandas.
+duckdb 
+numpy
+pyspark
