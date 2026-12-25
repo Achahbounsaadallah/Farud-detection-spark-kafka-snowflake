@@ -15,6 +15,7 @@ services:
     ports:
       - "8080:8080"
       - "7077:7077"
+      - "4040:4040"
 
     volumes:
       - ./data:/opt/project/data:ro
@@ -87,6 +88,9 @@ services:
     networks:
       - spark-network
 
+
+
 networks:
   spark-network:
     driver: bridge
+
